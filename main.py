@@ -101,4 +101,4 @@ with open('dossier1/test4', mode='x', encoding='utf8') as f :
 
 # mode = '+' read + write, permet de lire et d'ecrire en meme temp dans le fichier
 with open('dossier/test4', mode='+', encoding='utf8') as f :
-    f.write("je suis une ligne ecrite avec le mode lecture ecriture ")
+    f.write("je suis une ligne ecrite avec le mode lect ure ecriture ")

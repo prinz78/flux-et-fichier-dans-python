@@ -1,0 +1,8 @@
+ceci est l'exercice nuage de mot qui serra representée dans un fichier JASON
+
+le premier mot du fichier
+le deuxieme mot du fichier
+le 3 éme mot du fichier
+le 4 éme mot du fichier
+
+à plus tard pour le fichier JASON
